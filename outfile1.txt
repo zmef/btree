@@ -1,0 +1,22 @@
+NUMBER OF RECORDS: 4, ID INDEX: 3 nodes, NAME INDEX: 3 nodes.
+COMMAND: find ID 000000097
+64:000000097 Brill           Eric            1 NLP  brill@vt.edu        
+COMMAND: find name Platt
+0:000000088 Platt           John            0 ML   jplatt@vt.edu       
+COMMAND: find name Chen
+192:000000003 Chen            Zheng           1 CN   zhengc@msn.com      
+COMMAND: add 000000060 Shaffer Clifford 1 ALG shaffer@vt.edu
+STUDENT 000000060 ADDED (256;0;0)
+COMMAND: add 000000066 Platt Jenny 1 UNK platt@vt.edu
+STUDENT 000000066 ADDED (320;1;0)
+COMMAND: add 000000021 Chen Jian 0 cSE jchen@vt.edu
+STUDENT 000000021 ADDED (384;0;0)
+COMMAND: dump by ID
+192:000000003 Chen            Zheng           1 CN   zhengc@msn.com       384:000000021 Chen            Jian            0 cSE  jchen@vt.edu         128:000000056 Dumais          Susan           2 IR   dumais@aol.com       256:000000060 Shaffer         Clifford        1 ALG  shaffer@vt.edu       320:000000066 Platt           Jenny           1 UNK  platt@vt.edu         0:000000088 Platt           John            0 ML   jplatt@vt.edu        64:000000097 Brill           Eric            1 NLP  brill@vt.edu        
+COMMAND: dump by name
+64:000000097 Brill           Eric            1 NLP  brill@vt.edu         192:000000003 Chen            Zheng           1 CN   zhengc@msn.com       384:000000021 Chen            Jian            0 cSE  jchen@vt.edu         128:000000056 Dumais          Susan           2 IR   dumais@aol.com       0:000000088 Platt           John            0 ML   jplatt@vt.edu        320:000000066 Platt           Jenny           1 UNK  platt@vt.edu         256:000000060 Shaffer         Clifford        1 ALG  shaffer@vt.edu      
+COMMAND: add 000000098 Chen Xiao 2 XX cx@yahoo.com
+STUDENT 000000098 ADDED (448;0;1)
+COMMAND: find name Vergara
+NOT FOUND
+NUMBER OF RECORDS: 8, ID INDEX: 4 nodes, NAME INDEX: 4 nodes.

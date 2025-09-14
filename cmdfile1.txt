@@ -1,0 +1,10 @@
+find ID 000000097
+find name Platt
+find name Chen
+add 000000060 Shaffer Clifford 1 ALG shaffer@vt.edu
+add 000000066 Platt Jenny 1 UNK platt@vt.edu
+add 000000021 Chen Jian 0 cSE jchen@vt.edu
+dump by ID
+dump by name
+add 000000098 Chen Xiao 2 XX cx@yahoo.com
+find name Vergara
